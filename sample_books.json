@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Sample Book One",
+    "isbn": "9780000000001",
+    "price": 15.0
+  },
+  {
+    "title": "Sample Book Two",
+    "isbn": "9780000000002",
+    "price": 20.0
+  }
+]
